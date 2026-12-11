@@ -24,9 +24,9 @@ N/A
 Upon request, I've compiled my handwritten notes for various courses below. They all likely have mistakes, and I'm happy to fix them if you let me know. Some of the notes have section numbers; this was following a specific textbook at the time, but the notes are largely independent.
 
 ### Calculus
-| ---- | ---- |
-| Notes | Worksheets |
-| ---- | ---- |
+
+| **Notes** | **Worksheets** |
+| :--- | :--- |
 | [Limits](assets/pdf/1_1.pdf) | |
 | [Limits, formally](assets/pdf/1_2.pdf) | |
 | [Computing limits](assets/pdf/1_3.pdf) | |
