@@ -20,10 +20,10 @@ author: Abhay Goel
 ###############################################
 
 navbar-links:
-  Home: ""
-  About Me: "aboutme"
-  Curriculum Vitae: "cv"
-  Posts: "posts"
+  Home: "/"
+  About Me: "/aboutme"
+  Curriculum Vitae: "/cv"
+  Posts: "/posts"
 
 ################
 # --- Logo --- #
