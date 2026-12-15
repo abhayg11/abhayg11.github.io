@@ -30,25 +30,21 @@ But these lists are not exhaustive. If you're unsure if I'm willing and able to 
 
 ## Pricing
 
-The pricing model depends on your goals. I have different pricing for short-term test prep, long-term skill building, and extra advancement. All three models have a base price for 1-1 tutoring, along with a smaller fee for additional students. If you need the direct attention, schedule individual sessions with me; but if you're more interested in splitting the cost with a group of friends, choose one of the small-group options.
+The pricing model depends on your goals. I have different pricing for long-term skill building and short-term test prep. Both models have a base price for 1-1 tutoring, along with a smaller fee for additional students. If you need the direct attention, schedule individual sessions with me; but if you're more interested in splitting the cost with a group of friends, choose one of the small-group options.
 
 Finding a tutor that fits your needs is difficult but important, so I will do a single 1-hour session free of charge for anyone unsure if I'm the right person for you.
 
-#### Test prep
-
-If you're preparing for a test, we will plan our sessions as frequently as you need at a cost of $75/hr for 1-1 lessons. This allows for extra flexibility for you so we can cram if needed with multiple sessions in the same week for as long as needed.
-
-I will also allow for additional students up to a maximum group size of 8 people at a charge of an extra $15/hr per added student. So if you and your two friends are all prepping for the same test, I can tutor you all together for $105/hr, which works out to just $35/hr for each of you.
-
 #### Skill-building
 
-If you're more interested in longterm skill-building, this is the option for you! For this option, we plan 1-2 weekly sessions based on your availability and you prepay for the full set of 4-32 sessions at a rate of $50/hr. *Note:* I do not accept fewer than 4 sessions at this rate because the intention is to build your skills over the long term, and I take more detailed notes on your progress, strengths, and weaknesses.
+If you're interested in long-term skill building, this is the option for you! For this option, we plan 1-2 weekly sessions based on your availability and you pay for at least 4 sessions initially, with each future session paid as they're scheduled at a rate of $50/hr. *Note:* I do not accept fewer than 4 sessions at this rate because the intention is to build your skills over the long term, and I take more detailed notes on your progress, strengths, and weaknesses.
 
 I will also allow for additional students up to a maximum group size of 14 people at a charge of an extra $8/hr per added student. So if you and your five friends are all in the same class, I can tutor you all together for $90/hr, which works out to just $15/hr for each of you.
 
-#### Advancement
+#### Test prep
 
-Finally, if you're interested in learning something entirely new, I also accept students by interview. These are highly specific and depend on your specific case, but pricing ranges from $10/hr to $50/hr depending on your interest, my availability, and my prior understanding (as this influences the work I do outside of our meetings).
+If you're preparing for a test, there is no minimum number of sessions or maximum session length. We will plan our sessions as frequently as you need at a cost of $75/hr for 1-1 lessons. This allows for extra flexibility for you so we can cram if needed with multiple sessions in the same week for as long as needed.
+
+I will also allow for additional students up to a maximum group size of 8 people at a charge of an extra $15/hr per added student. So if you and your two friends are all prepping for the same test, I can tutor you all together for $105/hr, which works out to just $35/hr for each of you.
 
 #### Summary
 
@@ -65,9 +61,8 @@ function setup() {
     } else if (document.getElementById('long').checked) {
     	a.min = 1; a.max = 14;
         b.min = 4; b.max = 32;
-    } else if (document.getElementById('adv').checked) {
     }
-    update();
+	update();
 }
 
 function update() {
@@ -89,11 +84,6 @@ function update() {
         b.value = '$'+(42+8*n);
         c.value = '$'+(8+42.0/n).toFixed(2);
         d.value = '$'+(8*m+42.0*m/n).toFixed(2);
-    } else if (document.getElementById('adv').checked) {
-    	a.value = "Let's talk!";
-        b.value = "Let's talk!";
-        c.value = "Let's talk!";
-        d.value = "Let's talk!";
     }
 }
 </script>
@@ -103,8 +93,6 @@ function update() {
   <label for="test">Test Prep</label>
   <input type="radio" name="cls" id="long" onclick="setup()">
   <label for="long">Longterm skill-building</label>
-  <input type="radio" name="cls" id="adv" onclick="setup()">
-  <label for="adv">Advancement</label>
 
   <br>
   Number of students: <input type="range" id="studin" min="1" max="8" value="1" step="1" oninput="update()"><output id="stud">1</output><br>
